@@ -49,4 +49,4 @@ jobs:
         if: always()
         with:
           name: mugizi-life-planning-debug-apk
-          path: app/build/outputs/apk/debug/*.apkk
+          path: app/build/outputs/apk/debug/*.apk
