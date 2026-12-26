@@ -1,0 +1,8 @@
+{
+  "name": "MUGIZI FAMILY PLANNING",
+  "description": "A comprehensive Material 3 Smart School Management System featuring customized views for Admin, Teacher, Student, and Parent roles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
