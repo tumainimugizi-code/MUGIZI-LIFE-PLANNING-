@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1083450541117",
+    "project_id": "my-life-2027-cf214",
+    "storage_bucket": "my-life-2027-cf214.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083450541117:android:d39665aee4355ef40f5654",
+        "android_client_info": {
+          "package_name": "com.aistudio.mylife2027.unqrvz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjIQvmAP9gDJQRjq13HCayaLz63-3yu2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
