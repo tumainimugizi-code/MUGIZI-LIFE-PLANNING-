@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">My Life 2027</string>
+    <string name="google_sign_in_web_client_id" translatable="false"></string>
 </resources>
